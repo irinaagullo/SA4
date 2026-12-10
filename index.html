@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SA4 · La humanidad y el medio · Clase con Irina</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="bg-shapes" aria-hidden="true">
+    <span class="shape s1"></span>
+    <span class="shape s2"></span>
+    <span class="shape s3"></span>
+    <span class="shape s4"></span>
+  </div>
+
+  <!-- LOGIN OVERLAY -->
+  <section id="login-screen" class="login-overlay">
+    <div class="login-card">
+      <div class="brand-badge">
+        <span class="brand-dot"></span>
+        <span>CLASE CON IRINA · IES MONASTIL · 1.º ESO</span>
+      </div>
+      <h1>La humanidad y el medio</h1>
+      <p class="login-subtitle">Plataforma interactiva de Geografía e Historia · SA4. Entra con tu nombre para guardar tu progreso y precisión.</p>
+      <form id="login-form" class="login-form">
+        <label for="student-name">Nombre y apellidos</label>
+        <input id="student-name" type="text" placeholder="Ej. Sofía Martínez López" required autocomplete="name" />
+        <label for="student-group">Grupo</label>
+        <select id="student-group">
+          <option value="1.º ESO A">1.º ESO A</option>
+          <option value="1.º ESO B">1.º ESO B</option>
+          <option value="1.º ESO C">1.º ESO C</option>
+          <option value="1.º ESO D">1.º ESO D</option>
+        </select>
+        <button type="submit" class="btn-primary">Comenzar aventura</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- TOP GENIALLY-STYLE BAR -->
+  <header class="topbar">
+    <div class="topbar-left">
+      <div class="logo-pill">
+        <span class="logo-icon">🌍</span>
+        <div>
+          <strong>SA4 · LA HUMANIDAD Y EL MEDIO</strong>
+          <small>Clase con Irina · IES Monastil (Elda)</small>
+        </div>
+      </div>
+    </div>
+
+    <nav class="mode-nav" aria-label="Modos de actividad">
+      <button class="mode-btn active" data-mode="matching">
+        <span class="icon">🧩</span> Emparejar
+      </button>
+      <button class="mode-btn" data-mode="hangman">
+        <span class="icon">🎯</span> Ahorcado
+      </button>
+      <button class="mode-btn" data-mode="pasapalabra">
+        <span class="icon">🔤</span> Pasapalabra
+      </button>
+      <button class="mode-btn" data-mode="quiz">
+        <span class="icon">⚡</span> Quiz Repaso
+      </button>
+    </nav>
+
+    <div class="topbar-right">
+      <div class="stats-pills">
+        <div class="stat-chip score-chip" title="Puntos">
+          <span>★</span> <strong id="hud-score">0</strong>
+        </div>
+        <div class="stat-chip accuracy-chip" title="Precisión">
+          <span>🎯</span> <strong id="hud-accuracy">100%</strong>
+        </div>
+      </div>
+      <div class="student-pill" id="student-badge">
+        <span id="hud-student">Alumnado</span>
+        <button type="button" id="btn-change-student" class="link-btn" title="Cambiar alumno/a">Cambiar</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN STAGE -->
+  <main class="stage-container">
+    <div class="stage-banner">
+      <div id="activity-header">
+        <span class="pill-tag" id="activity-tag">ACTIVIDAD INTERACTIVA</span>
+        <h2 id="activity-title">Relaciona conceptos y procesos</h2>
+        <p id="activity-desc">Selecciona una tarjeta de concepto y conéctala con su definición o causa correspondiente.</p>
+      </div>
+      <div class="banner-actions">
+        <button type="button" id="btn-reset-mode" class="btn-secondary">Reiniciar actividad</button>
+      </div>
+    </div>
+
+    <div id="game-mount" class="game-surface"></div>
+  </main>
+
+  <footer class="site-footer">
+    <span>Irina Agulló Marcos · Geografía e Historia · 1.º ESO (LOMLOE · Decreto 107/2022) · IES Monastil</span>
+    <span id="footer-sync-status">Progreso guardado localmente</span>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
